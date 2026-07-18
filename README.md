@@ -1,5 +1,3 @@
-# VFD Solutions Documentation Platform
-
 A modern **Agentic RAG** (Retrieval Augmented Generation) system for electrical documentation, combining internal knowledge base search with real-time web search capabilities.
 
 ## What's New: Agentic RAG with Web Search
